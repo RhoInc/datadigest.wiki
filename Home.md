@@ -1,6 +1,6 @@
 # Overview
 
-The **codebook** package provides an R interface for Rho's [web-codebook](https://github.com/RhoInc/web-codebook) JavaScript library, which provides a concise summary of every variable in a dataset. **codebook** includes interactive features such as real-time filters and requires minimal user configuration.  **codebook** has been built using the [htmlwidgets](htmlwidgets.org) framework.
+The **codebook** package provides an R interface for Rho's [web-codebook](https://github.com/RhoInc/web-codebook) JavaScript library, which provides a concise summary of every variable in a dataset. This tool includes interactive features such as real-time filters and requires minimal user configuration.  The R interface allows the analyst to interactively explore datasets within the typical analysis workflow and working environment.  **codebook** has been built using the [htmlwidgets](htmlwidgets.org) framework.
 
 ## Background
 
@@ -13,7 +13,7 @@ devtools::install_github("RhoInc/codebook")
 
 ## Use
 
-3. Produce an interactive codebook to explore in the RStudio viewer or an Rmarkdown or HTML document:
+1. Produce an interactive codebook to explore in the RStudio viewer or an Rmarkdown or HTML document:
 ```r
 codebook(data = mtcars)
 ```
