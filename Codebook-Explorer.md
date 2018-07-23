@@ -1,0 +1,1 @@
+Placeholder for information about explorer() and explorerApp()
