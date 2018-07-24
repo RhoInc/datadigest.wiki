@@ -1,3 +1,5 @@
+```codebook()``` and ```codebookApp()``` produce interactive data summaries of a provided data frame.  These summaries contain the Codebook view, Data Listing view, Settings view, Charts view described here.
+
 ## codebook()
 
 Produce an interactive codebook to explore in the RStudio viewer or an Rmarkdown or HTML document.  The user simply passes a data frame via the ```data``` argument.
