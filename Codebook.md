@@ -1,3 +1,5 @@
+Produce an interactive codebook to explore your dataset of choice.
+
 ## Use
 
 1. Produce an interactive codebook to explore in the RStudio viewer or an Rmarkdown or HTML document:
