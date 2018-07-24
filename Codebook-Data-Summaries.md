@@ -39,18 +39,3 @@ title of the codebook, and is updated whenever filters or highlighting changes.
 associated records. In particular, the participants are highlighted in other charts in the Codebook view, in the
 Data Listing view, and in the Charts view.  
 
-## codebook()
-
-Produce an interactive codebook to explore in the RStudio viewer or an Rmarkdown or HTML document.  The user simply passes a data frame via the ```data``` argument.
-```r
-codebook(data = mtcars)
-```
-
-## codebookApp()
-
-Run the codebook Shiny application*.  The codebook shiny application, which will produce an interactive from data from your R environment or a file upload.  Decide on a format (interactive summary vs. static summary from **Hmisc::describe**) and download the codebook as an HTML file. 
-```r
-codebookApp()
-```
-
-*If you use RStudio, this app will be available to you as an RStudio addin upon package installation. You can access the addin from the RStudio toolbar.
