@@ -4,13 +4,16 @@
 
 Produce an interactive codebook to explore in the RStudio viewer or an Rmarkdown or HTML document.  The user simply passes a data frame via the ```data``` argument.
 ```r
+### Generate a codebook by specifying a data frame of choice.
 codebook(data = mtcars)
 ```
 
 ## codebookApp()
 
-Run the codebook Shiny application*.  The codebook shiny application, which will produce an interactive from data from your R environment or a file upload.  Decide on a format (interactive summary vs. static summary from **Hmisc::describe**) and download the codebook as an HTML file. 
+Run the codebook Shiny application*.  The codebook shiny application, which will produce an interactive codebook using data from your R environment or a file upload.  Optionally select to view a static summary of the data using ```Hmisc::describe()```.  The resulting codebook (interactive or static) may be downloaded as an HTML file. 
+
 ```r
+### Run the codebook Shiny application in the browser.
 codebookApp()
 ```
 
