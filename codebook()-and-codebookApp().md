@@ -17,4 +17,9 @@ Run the codebook Shiny application*.  The codebook shiny application produces an
 codebookApp()
 ```
 
+## Shiny bindings
+
+The codebook can be embedded in a Shiny application using the Shiny output and render functions: ```codebookOutput()``` and ```renderCodebook```.
+
+
 *If you use RStudio, this app will be available to you as an RStudio addin upon package installation. You can access the addin from the RStudio toolbar.
