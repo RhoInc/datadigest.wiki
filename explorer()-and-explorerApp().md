@@ -26,4 +26,8 @@ Run the explorer Shiny application*.  The explorer shiny application generates a
 explorerApp()
 ```
 
+## Shiny bindings
+
+The codebook explorer can be embedded in a Shiny application using the Shiny output and render functions: ```explorerOutput()``` and ```renderExplorer```.
+
 *If you use RStudio, this app will be available to you as an RStudio addin upon package installation. You can access the addin from the RStudio toolbar.
