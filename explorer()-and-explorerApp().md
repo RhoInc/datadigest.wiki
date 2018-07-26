@@ -1,5 +1,6 @@
 ```explorer()``` and ```explorerApp()``` produce interactive data summaries of one or more user-specified data frames.  These summaries contain all 5 data summary views described [here](https://github.com/RhoInc/codebook/wiki/Codebook-Data-Summaries).
 
+![explorer image #1](https://user-images.githubusercontent.com/14199771/43270013-14607fa6-90c2-11e8-8d8f-5cd654acab77.png)
 ## explorer()
 
 Produce an interactive codebook explorer to explore data frames within the RStudio viewer, a web browser, or an Rmarkdown or HTML document.  
