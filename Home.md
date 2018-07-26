@@ -64,3 +64,6 @@ devtools::install_github("RhoInc/codebook")
 ```
 ## Use
 More information about using the codebook package can be found in subsequent pages of the Wiki.
+
+## Additional information
+Full documentation of Rho's **web-codebook** JavaScript library can be found [here](https://github.com/RhoInc/web-codebook/wiki).
