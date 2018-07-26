@@ -1,6 +1,6 @@
 ```explorer()``` and ```explorerApp()``` produce interactive data summaries of one or more user-specified data frames.  These summaries contain all 5 data summary views described [here](https://github.com/RhoInc/codebook/wiki/Codebook-Data-Summaries).
 
-<img src="https://user-images.githubusercontent.com/14199771/43270013-14607fa6-90c2-11e8-8d8f-5cd654acab77.png" width="250"  align="left" hspace="20"/> <img src="https://user-images.githubusercontent.com/14199771/43270425-0545a34c-90c3-11e8-9c94-54aabc2cf468.png" width="650" align="left"/> 
+<img src="https://user-images.githubusercontent.com/14199771/43270013-14607fa6-90c2-11e8-8d8f-5cd654acab77.png" width="250"  align="left" hspace="10"/> <img src="https://user-images.githubusercontent.com/14199771/43270425-0545a34c-90c3-11e8-9c94-54aabc2cf468.png" width="650" align="left"/> 
 
 ## explorer()
 
