@@ -3,6 +3,7 @@
 <img src="https://user-images.githubusercontent.com/14199771/43270013-14607fa6-90c2-11e8-8d8f-5cd654acab77.png" width="220"  align="left" hspace="10"/> <img src="https://user-images.githubusercontent.com/14199771/43270425-0545a34c-90c3-11e8-9c94-54aabc2cf468.png" width="620" align="left"/> 
 
 <br> 
+
 ## explorer()
 
 Produce an interactive codebook explorer to explore data frames within the RStudio viewer, a web browser, or an Rmarkdown or HTML document.  
