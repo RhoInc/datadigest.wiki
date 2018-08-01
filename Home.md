@@ -1,6 +1,6 @@
 # Overview
 
-The **codebook** package provides a simple interactive framework for exploring data. A web-based [demo](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html) is available here!
+The **codebook** package provides a simple interactive framework for exploring data. A web-based [demo is available here.](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html) 
 
 The package serves as an R interface for Rho's [web-codebook](https://github.com/RhoInc/web-codebook) JavaScript library. This tool provides a concise summary of every variable in a data frame and includes interactive features such as real-time filters, grouping, and highlighting. The R interface allows the analyst to interactively explore datasets within the typical analysis workflow and working environment as shown in the screenshot below and more details are available in the associated [manuscript](https://phusewiki.org/docs/2018_US%20Connect18/DV%20STREAM/dv12%20final.pdf). 
 
