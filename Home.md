@@ -11,12 +11,20 @@ The **codebook** package provides a simple interactive framework for exploring d
 
 ## Usage
 
-Installing and using the codebook typically only requires a few lines of code: 
+Installing and using the codebook typically only requires a few lines of code. To summarize a single file: 
 
 ```r
 devtools::install_github("RhoInc/codebook")
 library("codebook")
 codebook(data = mtcars)
+```
+
+Or to explore all of the data loaded in the current R session: 
+
+```r
+devtools::install_github("RhoInc/codebook")
+library("codebook")
+explorer(data = NULL, addEnv = TRUE)
 ```
 
 More detailed information about using the **codebook** package can be found in subsequent pages of the Wiki.
