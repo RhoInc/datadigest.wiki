@@ -1,5 +1,7 @@
 [**Home**](Home)
 
+[**Background**](Background)
+
 **Codebook**
 
 - [Features](Codebook-features)
