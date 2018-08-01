@@ -1,12 +1,17 @@
 # Overview
 
-The **codebook** package provides a simple interactive framework for exploring data ([demo site](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html)).
+The **codebook** package provides a simple interactive framework for exploring data. You can:
 
-The package serves as an R interface for Rho's [web-codebook](https://github.com/RhoInc/web-codebook) JavaScript library. This tool provides a concise summary of every variable in a data frame and includes interactive features such as real-time filters, grouping, and highlighting. The R interface allows the analyst to interactively explore datasets within the typical analysis workflow and working environment as shown in the screenshot below and more details are available in the associated [manuscript](https://phusewiki.org/docs/2018_US%20Connect18/DV%20STREAM/dv12%20final.pdf). 
+- Try it out at the [demo site](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html)
+- Read more in the [manuscript](https://phusewiki.org/docs/2018_US%20Connect18/DV%20STREAM/dv12%20final.pdf)
+- Get technical details in this wiki 
+- See a screenshot below
 
 ![codebook image](https://user-images.githubusercontent.com/14199771/43269882-ccc06a26-90c1-11e8-9026-a91d67a57fcf.png)
 
 ## Background
+
+The package serves as an R interface for Rho's [web-codebook](https://github.com/RhoInc/web-codebook) JavaScript library. This tool provides a concise summary of every variable in a data frame and includes interactive features such as real-time filters, grouping, and highlighting. The R interface allows the analyst to interactively explore datasets within the typical analysis workflow and working environment as shown in the screenshot below and more details are available in the associated [manuscript](https://phusewiki.org/docs/2018_US%20Connect18/DV%20STREAM/dv12%20final.pdf). 
 
 While the codebook works any rectangular data set from any data domain, the tool was developed to aid in the exploration and monitoring of clinical trial data.  Trials requires vigorous monitoring and exploration of the incoming data.  These technical tasks are imperative for ensuring data quality and proper interpretation of study results, but are often time-consuming and awkward using standard static data summaries. The interactive codebook was designed to streamline the process.
 
