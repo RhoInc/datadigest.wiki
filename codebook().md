@@ -6,7 +6,7 @@ Optionally, advanced users can customize the appearance and behavior of the inte
 
 | Param | Type | Description |
 | --- | --- | --- |
-| data | `data-frame` | data to be summarized |
+| data | `data.frame` | data to be summarized |
 | settings | `list` | optional config object customizing codebook appearance and behavior |
 
 # Example
