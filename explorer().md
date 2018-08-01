@@ -4,9 +4,9 @@ Produces an interactive codebook explorer to explore data frames within the RStu
 
 | Param | Type | Description |
 | --- | --- | --- |
-| data | `data-frame` or `list` | data to be summarized |
-| addEnv | `boolean` | specifies whether to load all data-frames in current R environment (default = false)|
-| demo | `list` | specifies whether to load sample data sets and ignore other options (default = false) |
+| data | `list` or `chr` containing the names of data frames | data to be summarized |
+| addEnv | `logical` | specifies whether to load all data-frames in current R environment (default = FALSE)|
+| demo | `list` | specifies whether to load sample data sets and ignore other options (default = FALSE) |
 
 ## Examples
 
