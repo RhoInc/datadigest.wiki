@@ -21,12 +21,15 @@ codebook(data = mtcars)
 
 More detailed information about using the **codebook** package can be found in subsequent pages of the Wiki.
 
-## R package
+## Technical details
 
-**codebook** has been built using the [htmlwidgets](htmlwidgets.org) framework and consists of two key functions: ```codebook()``` and ```explorer()```.  ```codebook()``` delivers an interactive interface for a single data frame. ```explorer()``` extends this functionality, allowing the user to navigate through multiple data frames. While ```codebook()``` and ```explorer()``` can be loaded as HTML widgets using their respective R functions, the package also includes a dedicated Shiny application for each. The shiny applications offer easy access to data currently loaded in the R session, the ability to upload data files, and/or the ability to download a static or interactive data summary. Following package installation, RStudio users may access the two applications via the toolbar as RStudio add-ins.
+The package serves as an R interface for Rho's [web-codebook](https://github.com/RhoInc/web-codebook) JavaScript library. The r version of the codebook has been built using the [htmlwidgets](htmlwidgets.org) framework and consists of two key functions: ```codebook()``` and ```explorer()```.  ```codebook()``` delivers an interactive interface for a single data frame while ```explorer()``` extends this functionality, allowing the user to navigate through multiple data frames. 
+
+While ```codebook()``` and ```explorer()``` can be loaded as HTML widgets using their respective R functions, the package also includes a dedicated Shiny application for each. The shiny applications offer easy access to data currently loaded in the R session, the ability to upload data files, and/or the ability to download a static or interactive data summary. Following package installation, RStudio users may access the two applications via the toolbar as RStudio add-ins.
 
 ## Additional information
+- Github Repository for the **web-codebook** JavaScript library can be found [here](https://github.com/RhoInc/web-codebook/wiki).
 - [Slides](https://phusewiki.org/docs/2018_US%20Connect18/DV%20STREAM/dv12%20final.pdf) and [Paper](https://phusewiki.org/docs/2018_US%20Connect18/DV%20STREAM/dv12%20final.pdf) from PhUSE Connect 2018
-- Documentation of the underlying **web-codebook** JavaScript library can be found [here](https://github.com/RhoInc/web-codebook/wiki).
+
 
 
