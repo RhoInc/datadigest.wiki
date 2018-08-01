@@ -1,4 +1,4 @@
-## codebook(data, config)
+## codebook()
 
 Produce an interactive codebook widget using the `htmlwidgets` framework. The resulting codebook can be viewed using the RStudio viewer or an Rmarkdown or HTML document.  The user simply passes a data frame via the ```data``` argument. 
 
