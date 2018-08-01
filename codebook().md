@@ -1,4 +1,4 @@
-## codebook()
+# codebook()
 
 Produce an interactive codebook widget using the `htmlwidgets` framework. The resulting codebook can be viewed using the RStudio viewer or an Rmarkdown or HTML document.  The user simply passes a data frame via the ```data``` argument. 
 
@@ -8,3 +8,12 @@ Optionally, advanced users can customize the appearance and behavior of the inte
 | --- | --- | --- |
 | data | `data-frame` | data to be summarized |
 | config | `list` | optional config object customizing codebook appearance and behavior |
+
+# Example
+
+```r
+devtools::install_github("RhoInc/codebook")
+library("codebook")
+codebook(data = mtcars)
+```
+
