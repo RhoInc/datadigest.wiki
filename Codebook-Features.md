@@ -6,8 +6,7 @@ Codebooks seek to provide a concise data summary for any given data set by using
 
 ![codebook image](https://user-images.githubusercontent.com/14199771/43269882-ccc06a26-90c1-11e8-9026-a91d67a57fcf.png)
 
-The Codebook view shows a concise summary for each variable in the loaded data set. The summaries are
-collapsed by default, with only the variable name, label (if any), distribution and missing data summary (if any) shown. This view provides a concise summary of the entire data set. 
+The Codebook view (shown above) displays a concise summary for each variable in the loaded data set. The summaries are collapsed by default, with only the variable name, label (if any), distribution and missing data summary (if any) shown. This view provides a concise summary of the entire data set. 
 
 Users can click any variable to see additional details. Appropriate summary statistics, frequency tables and charts are provided. Histograms with box plots are drawn for continuous variables and bar charts for categorical variables. Variable level metadata is also shown beneath the chart if provided by the user.
 
