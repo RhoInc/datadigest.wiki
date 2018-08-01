@@ -12,7 +12,7 @@
 
 **Explorer**
 
-- [Demo](Explorer-features)
+- [Features](Explorer-features)
 
 - [explorer()](explorer())
 
