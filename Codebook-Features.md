@@ -2,10 +2,6 @@
 
 Codebooks seek to provide a concise data summary for any given data set by using several view that share interactive functionality. A high-level overview of the views is provided below, but additional detail and examples are available in the accompanying manuscript: [Web Codebooks - Interactive Data Summaries for Clinical Trial Data](https://phusewiki.org/docs/2018_US%20Connect18/DV%20STREAM/dv12%20final.pdf)
 
-# Live Demo
-
-A live demo is available [here](). 
-
 # Codebook View
 
 ![codebook image](https://user-images.githubusercontent.com/14199771/43269882-ccc06a26-90c1-11e8-9026-a91d67a57fcf.png)
