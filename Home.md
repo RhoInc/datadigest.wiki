@@ -5,6 +5,7 @@ The **codebook** package provides a simple interactive framework for exploring d
 - Try it out at the [demo site](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html)
 - Read more in the [manuscript](https://phusewiki.org/docs/2018_US%20Connect18/DV%20STREAM/dv12%20final.pdf)
 - Get technical details in this wiki 
+- Explorer common use cases in the [vignette](https://github.com/RhoInc/codebook/blob/master/vignettes/codebook.Rmd)
 - See a screenshot below
 
 ![codebook image](https://user-images.githubusercontent.com/14199771/43269882-ccc06a26-90c1-11e8-9026-a91d67a57fcf.png)
