@@ -1,11 +1,11 @@
 # Overview
 
-The **codebook** package provides a simple interactive framework for exploring data. You can:
+The **datadigest** package provides a simple interactive framework for exploring data. You can:
 
 - Try it out at the [demo site](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html)
 - Read more in the [manuscript](https://phusewiki.org/docs/2018_US%20Connect18/DV%20STREAM/dv12%20final.pdf)
 - Get technical details in this wiki 
-- Explorer common use cases in the [vignette](https://github.com/RhoInc/codebook/blob/master/vignettes/codebook.Rmd)
+- Explore common use cases in the [vignette](https://github.com/RhoInc/codebook/blob/master/vignettes/codebook.Rmd)
 - See a screenshot below
 
 ![codebook image](https://user-images.githubusercontent.com/14199771/43269882-ccc06a26-90c1-11e8-9026-a91d67a57fcf.png)
@@ -15,18 +15,20 @@ The **codebook** package provides a simple interactive framework for exploring d
 Installing and using the codebook typically only requires a few lines of code. To summarize a single file: 
 
 ```r
-devtools::install_github("RhoInc/codebook")
-library("codebook")
+install.packages("datadigest")
+library("datadigest")
 codebook(data = mtcars)
 ```
 
 Or to explore all of the data loaded in the current R session: 
 
 ```r
-devtools::install_github("RhoInc/codebook")
-library("codebook")
+install.packages("datadigest")
+library("datadigest")
 explorer(data = NULL, addEnv = TRUE)
 ```
+
+To use the development version of the package, install using `devtools::install_github("RhoInc/datadigest")` instead of via `install.packages("datadigest")`. Also, note that the name of this repo changed from "rhoinc/codebook" to "rhoinc/datadigest" prior to the release of v1.0 on CRAN. Any links to the codebook repo will automatically redirect.
 
 More detailed information about using the **codebook** package can be found in subsequent pages of the Wiki.
 
